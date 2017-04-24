@@ -27,7 +27,7 @@ interface IModuleMetadata {
 * **Controllers:** list of controllers which are bounded to this module.
 * **Providers:** list of services / components / singletons
 
-Declaring a root or application module **application.ts** and root module requires **Logger**, **Router** providers to be provided and those services are built-in framework.
+Declaring a root or application module (**application.ts**) and root module requires **Logger**, **Router** providers to be provided and those services are built-in framework.
 
 ```ts
 import {Module, Logger, Inject, IAfterConstruct, Router, Methods, LogLevels} from "typeix";
