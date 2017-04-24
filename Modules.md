@@ -1,5 +1,6 @@
-![](http://www.igorivanovic.info/media/typeix_modules.png)
 Each application is set of various modules and each application requires at least root module.
+
+![](http://www.igorivanovic.info/media/typeix_modules.png)
 
 Each module is set of:
 * Controllers
