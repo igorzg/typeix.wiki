@@ -21,6 +21,7 @@
 ## Agenda
 * [Getting started](https://github.com/igorzg/typeix/wiki/Getting-Started)
 * [Modules](https://github.com/igorzg/typeix/wiki/Modules)
+* [Controllers](https://github.com/igorzg/typeix/wiki/Controllers)
 
 ## Publications
 #### Typeix Munich node user group 2017.03.23 
