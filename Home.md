@@ -10,7 +10,7 @@
 [View demo application](http://www.igorivanovic.info/typeix-demo-app/)
 
 ## Features
-* Dependency Injection - partial JSR 330 standard
+* Dependency Injection 
 * Modular design
 * MVC structure
 * Component driven -> singletons -> depends on injection level
