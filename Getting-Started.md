@@ -29,7 +29,7 @@ npm install typeix --save
 Add tsconfig.json
 ```json
 {
-  "version": "2.0.3",
+  "version": "2.3.0",
   "compileOnSave": true,
   "compilerOptions": {
     "declaration": true,
