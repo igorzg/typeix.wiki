@@ -56,3 +56,21 @@ Add tsconfig.json
   ]
 }
 ```
+Add following npm compile and start scripts to package.json
+```bash
+{
+  "name": "demo-app",
+  "version": "0.0.1",
+  "scripts": {
+    "compile": "tsc -p tsconfig.json",
+    "start": "npm run compile && node build/bootstrap.js"
+  },
+  "devDependencies": {
+    "@types/node": "^7.0.13",
+    "typescript": "^2.3.0"
+  },
+  "dependencies": {
+    "typeix": "^1.0.0-beta.13"
+  }
+}
+```
