@@ -6,7 +6,7 @@ Each module is set of:
 * Controllers
 * Routes which navigates to controllers
 * Services / components / models
-* Views - You can choose any templating engine
+* Views (you can choose any templating engine)
 * Imported modules
 
 Use **@Module( IModuleMetadata )** decorator to declare a module.
