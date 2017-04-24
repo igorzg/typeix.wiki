@@ -1,5 +1,11 @@
 ![](http://www.igorivanovic.info/media/typeix_modules.png)
-Each application is set of various modules and each application requires at least root module.
+Each application is set of various modules and each application requires at least root module. 
+Each module is set of:
+* Controllers
+* Routes which navigates to controllers
+* Services / components / models
+* Views - You can choose any templating engine
+* Imported modules
 
 Use **@Module( IModuleMetadata )** decorator to declare a module.
 
@@ -19,7 +25,7 @@ interface IModuleMetadata {
 * **Controllers:** list of controllers which are bounded to this module.
 * **Providers:** list of services / components / singletons
 
-Declaring a root module:
+Declaring a root or application module (**application.ts**):
 ```ts
 import {Module, Logger, Inject, IAfterConstruct, Router, Methods, LogLevels} from "typeix";
 import {Assets} from "./components/assets";
