@@ -91,7 +91,6 @@ export class HomeController {
   myActionIndex(@Chain data: string): Promise<string> {
     return this.engine.compileAndRender("home", {
       data,
-      id: "NO_ID",
       name: "this is home page",
       title: "Home page example"
     });
