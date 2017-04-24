@@ -1,5 +1,6 @@
 ![](http://www.igorivanovic.info/media/typeix_modules.png)
-Each application is set of various modules and each application requires at least root module. 
+Each application is set of various modules and each application requires at least root module.
+
 Each module is set of:
 * Controllers
 * Routes which navigates to controllers
@@ -69,7 +70,7 @@ export class Application implements IAfterConstruct {
     this.router.addRules([
       {
         methods: [Methods.GET],
-        route: "core/favicon",
+        route: "home/favicon",
         url: "/favicon.ico"
       },
       {
