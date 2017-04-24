@@ -1,4 +1,26 @@
-Welcome to the typeix wiki!
+# Typescript API for RESTful Services for (Node.js)
+
+[![Build Status](https://travis-ci.org/igorzg/typeix.svg?branch=master)](https://travis-ci.org/igorzg/typeix)
+[![npm version](https://badge.fury.io/js/typeix.svg)](https://badge.fury.io/js/typeix)
+
+* Works with node gte 6.x.x
+* Typeix has dependency injection inspired by Angular 2
+
+
+[View demo application](http://www.igorivanovic.info/typeix-demo-app/)
+
+## Features
+* Dependency Injection - partial JSR 330 standard
+* Modular design
+* MVC structure
+* Component driven -> singletons -> depends on injection level
+* Request Filters
+* Nice routing features -> supports static && dynamic routing && reverse router
+* Controller inheritance
+
+
+## Getting started
+
 
 #### Typeix Munich node user group 2017.03.23  
 [Presentation slides](http://bit.ly/2pVxnWX)
