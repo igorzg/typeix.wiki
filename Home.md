@@ -18,6 +18,7 @@
 * Nice routing features -> supports static && dynamic routing && reverse router
 * Controller inheritance
 
+## Agenda
 * [Getting started](https://github.com/igorzg/typeix/wiki/Getting-Started)
 
 #### Typeix Munich node user group 2017.03.23  
