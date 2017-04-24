@@ -70,7 +70,9 @@ Add following npm compile and start scripts to package.json
     "typescript": "^2.3.0"
   },
   "dependencies": {
+    "mu2": "^0.5.21", 
     "typeix": "^1.0.0-beta.13"
   }
 }
 ```
+mu2 is mustache is template engine, you can choose any templating engine.
