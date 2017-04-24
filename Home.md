@@ -1,4 +1,4 @@
-# Typescript API for RESTful Services for (Node.js)
+
 
 ## Topics
 * [Getting started](https://github.com/igorzg/typeix/wiki/Getting-Started)
@@ -12,6 +12,7 @@
 
 [![Typeix MNUG 2017.03.23](https://img.youtube.com/vi/IWT6hVTFX8g/0.jpg)](https://youtu.be/IWT6hVTFX8g "Typeix MNUG 2017.03.23")
 
+# Typescript API for RESTful Services for (Node.js)
 
 [![Build Status](https://travis-ci.org/igorzg/typeix.svg?branch=master)](https://travis-ci.org/igorzg/typeix)
 [![npm version](https://badge.fury.io/js/typeix.svg)](https://badge.fury.io/js/typeix)
