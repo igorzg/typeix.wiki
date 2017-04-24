@@ -35,7 +35,6 @@ import {TemplateEngine} from "./components/mu2";
  * \@Module is used to define application entry point class
  */
 @Module({
-  imports: [AdminModule], // imported modules
   controllers: [HomeController], // controllers attached to this module
   providers: [Logger, Router, Assets, TemplateEngine] // services attached to this module
 })
