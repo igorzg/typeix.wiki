@@ -1,5 +1,5 @@
-## How to
-* [Getting started](https://github.com/igorzg/typeix/wiki/Getting-Started)
+## Getting started
+* [Init project](https://github.com/igorzg/typeix/wiki/Getting-Started)
 * [Modules](https://github.com/igorzg/typeix/wiki/Modules)
 * [Controllers](https://github.com/igorzg/typeix/wiki/Controllers)
 
