@@ -8,7 +8,7 @@
 [![Build Status](https://travis-ci.org/igorzg/typeix.svg?branch=master)](https://travis-ci.org/igorzg/typeix)
 [![npm version](https://badge.fury.io/js/typeix.svg)](https://badge.fury.io/js/typeix)
 
-* Works with node gte 6.x.x
+> Works with node gte 6.x.x
 
 [Demo application](http://www.igorivanovic.info/typeix-demo-app/)
 
