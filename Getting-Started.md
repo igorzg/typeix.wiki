@@ -75,4 +75,4 @@ Add following npm compile and start scripts to package.json
   }
 }
 ```
-mu2 - mustache template engine, you can choose any templating engine typeix is not forcing you to choose any engine.
+mu2 - mustache template engine, you can choose any templating engine in this tutorial we choose well known [mustache](https://mustache.github.io/)
