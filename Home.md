@@ -7,7 +7,7 @@
 
 ....TBD
 
-## Getting started - hellow world
+## Getting started - hello world
 * [2.0 New project](https://github.com/igorzg/typeix/wiki/2.0-New-project)
 * [2.1 Application module](https://github.com/igorzg/typeix/wiki/2.1-Application-module)
 * [2.2 Home controller](https://github.com/igorzg/typeix/wiki/2.2-Home-controller)
