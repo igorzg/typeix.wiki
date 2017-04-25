@@ -1,6 +1,7 @@
 # Typescript API for RESTful Services for (Node.js)
 
 ## Core concepts
+* [1.0 Dependency injection](https://github.com/igorzg/typeix/wiki/1.0-Dependency-injection)
 * [1.1 Modules](https://github.com/igorzg/typeix/wiki/1.1-Modules)
 * [1.2 Controllers](https://github.com/igorzg/typeix/wiki/1.2-Controllers)
 
