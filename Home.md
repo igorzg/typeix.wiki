@@ -2,7 +2,7 @@
 
 ## Core concepts
 
-![](http://www.igorivanovic.info/media/request-flow.png)
+
 
 * [1.0 Dependency injection](https://github.com/igorzg/typeix/wiki/1.0-Dependency-injection)
 * [1.1 Modules](https://github.com/igorzg/typeix/wiki/1.1-Modules)
@@ -11,6 +11,10 @@
 * [1.4 Filters](https://github.com/igorzg/typeix/wiki/1.4-Filters)
 * [1.5 Routing](https://github.com/igorzg/typeix/wiki/1.5-Routing)
 * [1.6 Bootstrap server](https://github.com/igorzg/typeix/wiki/1.6-Bootstrap-server)
+
+Request flow:
+
+![](http://www.igorivanovic.info/media/request-flow.png)
 
 ....TBD
 
