@@ -2,7 +2,7 @@
 
 ## Getting started
 * [1.0 New project](https://github.com/igorzg/typeix/wiki/1.0-Getting-Started)
-* [1.1 Modules](https://github.com/igorzg/typeix/wiki/Modules)
+* [1.1 Modules](https://github.com/igorzg/typeix/wiki/1.1-Modules)
 * [1.2 Controllers](https://github.com/igorzg/typeix/wiki/Controllers)
 
 [![Build Status](https://travis-ci.org/igorzg/typeix.svg?branch=master)](https://travis-ci.org/igorzg/typeix)
