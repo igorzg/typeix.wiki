@@ -46,4 +46,6 @@ Request flow:
 ***
 [Presentation slides](http://bit.ly/2pVxnWX)
 
-[![Typeix MNUG 2017.03.23](http://www.igorivanovic.info/media/typeix.png)](https://youtu.be/IWT6hVTFX8g "Typeix MNUG 2017.03.23")
+[Typeix MNUG 2017.03.23](https://youtu.be/IWT6hVTFX8g)
+
+![](http://www.igorivanovic.info/media/typeix.png)
