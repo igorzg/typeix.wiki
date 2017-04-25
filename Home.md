@@ -30,7 +30,7 @@ Request flow:
 
 > Works with node gte 6.x.x
 
-[Demo application](http://www.igorivanovic.info/typeix-demo-app/)
+[Demo application](https://github.com/igorzg/typeix-demo-app)
 
 ## Features
 * Dependency Injection 
