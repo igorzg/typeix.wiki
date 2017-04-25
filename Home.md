@@ -1,4 +1,4 @@
-![](http://www.igorivanovic.info/media/typeix.png)
+![](http://www.igorivanovic.info/media/typeix.png | width=100)
 
 # Typescript framework for Node.js
 
