@@ -1,8 +1,8 @@
+![](http://www.igorivanovic.info/media/typeix.png)
+
 # Typescript API for RESTful Services for (Node.js)
 
 ## Core concepts
-
-
 
 * [1.0 Dependency injection](https://github.com/igorzg/typeix/wiki/1.0-Dependency-injection)
 * [1.1 Modules](https://github.com/igorzg/typeix/wiki/1.1-Modules)
