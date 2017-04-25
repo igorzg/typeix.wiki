@@ -1,6 +1,6 @@
 ![](http://www.igorivanovic.info/media/typeix.png)
 
-# Typescript API for RESTful Services for (Node.js)
+# Typescript framework for Node.js
 
 ## Core concepts
 
