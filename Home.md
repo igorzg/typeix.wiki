@@ -11,7 +11,7 @@
 * [2.0 New project](https://github.com/igorzg/typeix/wiki/2.0-New-project)
 * [2.1 Application module](https://github.com/igorzg/typeix/wiki/2.1-Application-module)
 * [2.2 Home controller](https://github.com/igorzg/typeix/wiki/2.2-Home-controller)
-* [2.3 Create views service](https://github.com/igorzg/typeix/wiki/1.2-Controllers)
+* [2.3 Template engine](https://github.com/igorzg/typeix/wiki/2.3-Template-engine)
 * [2.4 Create bootstrap](https://github.com/igorzg/typeix/wiki/1.2-Controllers)
 
 ....TBD
