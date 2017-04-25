@@ -4,6 +4,8 @@
 * [1.0 Dependency injection](https://github.com/igorzg/typeix/wiki/1.0-Dependency-injection)
 * [1.1 Modules](https://github.com/igorzg/typeix/wiki/1.1-Modules)
 * [1.2 Controllers](https://github.com/igorzg/typeix/wiki/1.2-Controllers)
+* [1.3 Services](https://github.com/igorzg/typeix/wiki/1.3-Services)
+* [1.4 Filters](https://github.com/igorzg/typeix/wiki/1.4-Filters)
 
 ....TBD
 
