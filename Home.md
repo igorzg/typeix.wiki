@@ -6,6 +6,8 @@
 * [1.2 Controllers](https://github.com/igorzg/typeix/wiki/1.2-Controllers)
 * [1.3 Services](https://github.com/igorzg/typeix/wiki/1.3-Services)
 * [1.4 Filters](https://github.com/igorzg/typeix/wiki/1.4-Filters)
+* [1.5 Routing](https://github.com/igorzg/typeix/wiki/1.5-Routing)
+* [1.6 Bootstrap server](https://github.com/igorzg/typeix/wiki/1.6-Bootstrap-server)
 
 ....TBD
 
