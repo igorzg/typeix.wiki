@@ -16,12 +16,15 @@ Request flow:
 
 ....TBD
 
-## Getting started - hello world
+## Getting started
+
 * [2.0 New project](https://github.com/igorzg/typeix/wiki/2.0-New-project)
 * [2.1 Application module](https://github.com/igorzg/typeix/wiki/2.1-Application-module)
 * [2.2 Home controller](https://github.com/igorzg/typeix/wiki/2.2-Home-controller)
 * [2.3 Template engine](https://github.com/igorzg/typeix/wiki/2.3-Template-engine)
 * [2.5 Bootstrap](https://github.com/igorzg/typeix/wiki/2.5-Bootstrap)
+
+[View demo application](https://github.com/igorzg/typeix-demo-app)
 
 ....TBD
 
@@ -29,8 +32,6 @@ Request flow:
 [![npm version](https://badge.fury.io/js/typeix.svg)](https://badge.fury.io/js/typeix)
 
 > Works with node gte 6.x.x
-
-[Demo application](https://github.com/igorzg/typeix-demo-app)
 
 ## Features
 * Dependency Injection 
